@@ -11,3 +11,5 @@
 - CA7: Puedo ver un boton el cual me permite enviar mis credenciales e ingresar al sistema si los credenciales son correctos.
 - CA8: Si las credenciales son incorrectos el sistema debe mostrar un mensaje de error.
 - CA9: Si las credenciales son correctas el sistema debe enviarme al inico del sistema.
+
+# Crear una Facultad
