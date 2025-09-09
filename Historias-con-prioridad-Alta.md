@@ -136,3 +136,34 @@ En el apartado "Registrar docente".
 - CA52: El sistema valida que al dar clic en "Registrar docente", todos los campos esten llenos y se selecciono al menos una facultad.
 - CA53: Si se da clic en el boton "Registrar docente" con todos los datos llenados y correctos se solicita la confirmaicon mediante un mensaje emergente.
 - CA54: Si se registra un docente con exito se debe mostrar el mensaje "Se registro a <Nombre> exitosamente", mediante un mensaje emergente por 5 segundos.
+
+# Registrar gestion academica para su facultad
+**Tipo:** Funcional
+**Descripcion:** Solo los usuarios de "Coordinador facultativo" pueden acceder a esta funcionalidad, el cual me permite registrar una gestion academica docente dados los siguientes parametros:
+- Temporada (Codigo usado en UMSS para identificarlos 1 = Primer semestre, 2 = Segundo semestre, etc).
+- Año (Numero de 4 digitos).
+- Fecha de inico.
+- Fecha de finalizacion.
+**Criterios de aceptacion:**
+Estando registrado como "Coordinador facultativo"
+- CA1: Puedo acceder al apartado "Registrar gestion academica".
+En el apartado "Registrar gestion academica"
+- CA2: Se visualiza el titulo "Registrar gestion academcia".
+- CA3: Se visualiza el campo "Temporada".
+- CA4: El sistema muestra un ejemplo para el campo "Temporada".
+- CA5: El sistema valida que el dato proporcionado en el campo "Temporada" pertenezca a [1, 4].
+- CA6: Se visualiza el campo "Año".
+- CA7: El sistema muestra un ejemplo para el campo "Año".
+- CA8: El sistema valida que el dato proporrcionado en el campo "Año" sea de 4 digitos.
+- CA9: Se visualiza el campo "Fecha de inico".
+- CA10: El sistema muestra un ejemplo para el campo "Fecha de inico".
+- CA11: El sistema valida que el dato proporcionado en el campo "Fecha de inico" siga el formato de Boliva "DD/MM/AAAA".
+- CA12: Se visualiza el campo "Fecha de finalizacion".
+- CA13: El sistema muestra un ejemplo para el campo "Fecha de finalizacion".
+- CA14: El sistema valida que el dato proporcionado en el campo "Fecha de finalizacion" siga el formato de Bolivia "DD/MM/AAAA".
+- CA15: El sistema valida que el dato del campo "Fecha de finalizacion" no sea menor al de "Fecha de inicio".
+- CA16: Se visualiza el boton "Registrar periodo academico".
+- CA17: El sistema valida que al dar clic en "Registrar periodo academico" todos los datos fueron llenado correctamente.
+- CA18: El sistema solicita la confirmacion del usuario mediante una ventana emergente.
+- CA19: El sistema valida que no exista otro periodo academico con la misma temporada y año en esta facultad, en caso de existir debe lanzar el error "Ya existe una gestion academica con esta temporada y año en esta facultad.".
+- CA20: El sistema muestra un mensaje de confirmacion de 3 segundos cuando la gestion academica se registra con exito.
