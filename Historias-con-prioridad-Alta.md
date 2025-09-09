@@ -167,3 +167,20 @@ En el apartado "Registrar gestion academica"
 - CA18: El sistema solicita la confirmacion del usuario mediante una ventana emergente.
 - CA19: El sistema valida que no exista otro periodo academico con la misma temporada y año en esta facultad, en caso de existir debe lanzar el error "Ya existe una gestion academica con esta temporada y año en esta facultad.".
 - CA20: El sistema muestra un mensaje de confirmacion de 3 segundos cuando la gestion academica se registra con exito.
+
+# Registrar carrera para su facultad
+**Tipo:** Funcional
+**Descripcion:** Solo los usuarios de "Coordinador facultativo" pueden acceder a esta funcionalidad, el cual me permite registrar una carrera dados los siguientes parametros:
+- Nombre (Cadena).
+**Criterios de aceptacion:**
+Estando registrado como "Coordinador facultativo".
+- CA1: Puedo acceder al apartado "Registrar carrera".
+En el apartado "Registrar carrera".
+- CA2: Se visualiza el titulo "Registrar carrera".
+- CA3: Se visualiza el campo "Nombre de la carrera".
+- CA4: El sistema muestra un ejemplo en el campo "Nombre de la carrea".
+- CA5: Se visualiza el boton "Registrar carrera".
+- CA6: El sistema solicita la confirmacion mediante un mensaje emergente.
+- CA7: El sistema valida que no exista otra carrera con le mismo nombre en la facultad a la que pertenece el coordinador.
+- CA8: El sistema muestra un mensaje de confirmacion si la carrera fue registrada con exito por 5 segundos.
+
