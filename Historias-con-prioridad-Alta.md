@@ -184,3 +184,25 @@ En el apartado "Registrar carrera".
 - CA7: El sistema valida que no exista otra carrera con le mismo nombre en la facultad a la que pertenece el coordinador.
 - CA8: El sistema muestra un mensaje de confirmacion si la carrera fue registrada con exito por 5 segundos.
 
+# Registrar materia para su facultad
+**Tipo:** Funcional
+**Descripcion:** Solo los usuarios de "Coordinador facultativo" pueden acceder a esta funcionalidad, el cual me permite registrar una materia dados los siguientes parametros:
+- Codigo de la materia (Entero).
+- Nombre de la materia (Cadena).
+**Criterios de aceptacion:**
+Estando registrado como "Coordinador facultativo".
+- CA1: Puedo acceder al apartado "Registrar materia".
+En el apartado "Registrar materia".
+- CA2: Se visualiza el titulo "Registrar materia".
+- CA3: Se visualiza el campo "Codigo de la materia".
+- CA4: El sistema muestra un ejemplo para el campo "Codigo de la materia".
+- CA5: El sistema valida que el campo "Codigo de la materia" solo acepte numeros.
+- CA6: Se visualiza el campo "Nombre de la materia".
+- CA7: El sistema muestra un ejemplo para el campo "Nombre de la materia".
+- CA8: El sistema valida que el campo "Nombre de la materia" sea llenado.
+- CA9: Se visualiza el boton "Registrar materia".
+- CA10: El sistema valida que todos los campos sean llenados para dar clic en "Registrar materia".
+- CA11: El sistema solicita la confirmacion de la creacion mediante un mensaje emergente.
+- CA12: El sistema valida si el codigo de la materia aun no se encuentra registrado lo cual permite registrarlo exitosamente con un mensaje emergente de confirmacion por 5 segundos.
+- CA13: Si el codigo de la materia ya existe, el sistema valida que ambos nombres sean iguales y muestra una ventana emergente el cual indique "Este codigo y materia existe en la(s) carrera(s) de Ingenieria de Sistemas, desea seguir con el registro dado que esta materia es compartida para estas carrearas?" y permita continuar con el registro o rechazarlo, confirmando el registro mediante una ventana emergente por 5 segundos.
+
