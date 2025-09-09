@@ -65,3 +65,74 @@ En el apartado "Registrar coordinador"
 - CA23: El sistema valida que al dar clic en "Registrar coordinador", todos los campos esten llenos y se selecciono una facultad.
 - CA24: Si se da clic en el boton "Registrar coordinador" con todos los datos llenados y correctos se solicita la confirmaicon mediante un mensaje emergente.
 - CA25: Si se registra un coordinador con exito se debe mostrar el mensaje "Se registro a <Nombre> exitosamente", mediante un mensaje emergente por 5 segundos.
+
+# Registrar docente
+**Tipo:** Funcional
+**Descripcion:** Solo los usuarios de tipo "Coordinador" o "Coordinador facultativo" pueden acceder a esta funcionalidad, el cual me permite registrar a un coordinador docente dados los siguientes parametros:
+- Numero de carnet de identidad (Numero de al menos 7 digitos)
+- Nombre completo del coordinador (Cadena)
+- Numero de celular (numero de 8 digitos)
+- Contraseña (Cadena de al menos 6 caracteres)
+- Facultad a la que pertenece (Controlado mediante una caja de seleccion)
+**Criterios de aceptacion:**
+Estando registrado en el sistema como coordinador
+- CA1: Puedo acceder al apartado Registrar docente.
+En el apartado "Registrar docente"
+- CA2: Se visualiza el titulo "Registrar docente".
+- CA3: Se visualiza el campo "Carnet de identidad".
+- CA4: El sistema muestra un ejemplo en el campo "Carnet de identidad".
+- CA5: El sistema valida que el dato ingresado en el campo "Carnet de identidad" sea un numero de al menos 7 digitos.
+- CA6: Se visualiza el campo "Complemento".
+- CA7: El sistema muestra un ejemplo en el campo "Complemento".
+- CA8: El sistema valida que el dato ingresado en el campo "Complemento" siga el formato (-1A, -1B).
+- CA9: Se visualiza el campo "Nombre completo del coordinador".
+- CA10: El sistema muestra un ejemplo en el campo "Nombre completo del coordinador".
+- CA11: El sistema valida que el dato ingresado en el campo "Nombre completo del coordinador" no contenga numeros.
+- CA12: Se visualiza el campo "Numero de celular".
+- CA13: El sistema muestra un ejemplo en el campo "Numero de celular".
+- CA14: El sistema valida que el dato ingresado en el campo "Numero de celular" sea un numero de de 8 digitos.
+- CA15: Se visualiza el campo "Contraseña".
+- CA16: El sistema muestra un ejemplo en el campo "Contraseña".
+- CA17: El sistema valida que el dato ingresado en el campo "Contraseña" sea de al menos 6 caracteres.
+- CA18: Se visualiza el campo "Facultad".
+- CA20: El campo "Facultad" es una caja de seleccion.
+- CA21: El campo "Facultad" muestra todas las facultades que fueron registradas hasta el momento.
+- CA22: Se visualiza el boton "Añadir Facultad".
+- CA23: Se visualiza la tabla "Facultades a las que pertence el Docente".
+- CA23: Al dar clic en el boton "Añadir Facultad", la facultad seleccionada se añade a la tabla "Facultades a las que pertenece el Docente".
+- CA22: Se visualiza el boton "Registrar docente".
+- CA23: El sistema valida que al dar clic en "Registrar docente", todos los campos esten llenos y se selecciono al menos una facultad.
+- CA24: Si se da clic en el boton "Registrar docente" con todos los datos llenados y correctos se solicita la confirmaicon mediante un mensaje emergente.
+- CA25: Si se registra un docente con exito se debe mostrar el mensaje "Se registro a <Nombre> exitosamente", mediante un mensaje emergente por 5 segundos.
+
+Estando registrado en el sistema como coordinador facultativo
+- CA26: Puedo acceder al apartado "Registrar docente".
+En el apartado "Registrar docente".
+- CA27: Se visualiza el titulo "Registrar docente".
+- CA28: Se visualiza el campo "Buscar docente por CI".
+- CA29: El sistema muestra un ejemplo en el campo "Buscar docente por CI".
+- CA30: Se visualiza el boton "Buscar docente".
+- CA31: El sistema valida que al dar clic en "Buscar docente", el campo "Buscar docente por CI" fue llenado.
+- CA32: Si se da clic en "Buscar docente", llenando el campo "Buscar docente por CI" con un CI que no fue registrado, se debe mostra el error "No se encontro un docente registrado con el CI introducido".
+- CA33: SI se da clic en "Buscar docente", llenando el campo "Buscar docente por CI" con un CI que si fue registrado, se debe llenar todos los campos con los datos del docente, dichos campos no pueden ser modificados.
+- CA34: Se visualiza el campo "Carnet de identidad".
+- CA35: El sistema muestra un ejemplo en el campo "Carnet de identidad".
+- CA36: El sistema valida que el dato ingresado en el campo "Carnet de identidad" sea un numero de al menos 7 digitos.
+- CA37: Se visualiza el campo "Complemento".
+- CA38: El sistema muestra un ejemplo en el campo "Complemento".
+- CA39: El sistema valida que el dato ingresado en el campo "Complemento" siga el formato (-1A, -1B).
+- CA40: Se visualiza el campo "Nombre completo del coordinador".
+- CA41: El sistema muestra un ejemplo en el campo "Nombre completo del coordinador".
+- CA42: El sistema valida que el dato ingresado en el campo "Nombre completo del coordinador" no contenga numeros.
+- CA43: Se visualiza el campo "Numero de celular".
+- CA44: El sistema muestra un ejemplo en el campo "Numero de celular".
+- CA45: El sistema valida que el dato ingresado en el campo "Numero de celular" sea un numero de de 8 digitos.
+- CA46: Se visualiza el campo "Contraseña".
+- CA47: El sistema muestra un ejemplo en el campo "Contraseña".
+- CA48: El sistema valida que el dato ingresado en el campo "Contraseña" sea de al menos 6 caracteres.
+- CA49: Se visualiza el campo "Facultad".
+- CA50: El campo Facultad es estatico y muestra la facultad a la que pertenece este coordinador facultativo.
+- CA51: Se visualiza el boton "Registrar docente".
+- CA52: El sistema valida que al dar clic en "Registrar docente", todos los campos esten llenos y se selecciono al menos una facultad.
+- CA53: Si se da clic en el boton "Registrar docente" con todos los datos llenados y correctos se solicita la confirmaicon mediante un mensaje emergente.
+- CA54: Si se registra un docente con exito se debe mostrar el mensaje "Se registro a <Nombre> exitosamente", mediante un mensaje emergente por 5 segundos.
